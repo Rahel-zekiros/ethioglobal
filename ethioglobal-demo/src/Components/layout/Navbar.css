@@ -46,12 +46,13 @@
   color: #b58b50;
 }
 
+/* NAVIGATION LINKS */
+
 .nav-links {
   display: flex;
   align-items: center;
   justify-content: flex-end;
   gap: 20px;
-  flex-wrap: wrap;
 }
 
 .nav-links > a,
@@ -67,6 +68,8 @@
 .dropdown-button:hover {
   color: #b58b50;
 }
+
+/* DROPDOWN */
 
 .nav-dropdown {
   position: relative;
@@ -111,6 +114,8 @@
   color: #b58b50;
 }
 
+/* CART */
+
 .nav-links .cart-link {
   background: #253b32;
   color: white;
@@ -123,23 +128,32 @@
   color: white;
 }
 
-/* TABLET */
+/* HAMBURGER - HIDDEN ON DESKTOP */
+
+.mobile-menu-button {
+  display: none;
+}
+
+/* TABLET AND MOBILE */
 
 @media (max-width: 900px) {
   .navbar {
-    flex-direction: column;
-    align-items: flex-start;
+    padding: 14px 5%;
   }
 
   .nav-links {
-    justify-content: flex-start;
-    gap: 15px;
+    gap: 13px;
+  }
+
+  .nav-links > a,
+  .dropdown-button {
+    font-size: 13px;
   }
 }
 
 /* MOBILE */
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .announcement {
     font-size: 11px;
     padding: 9px 5px;
@@ -147,19 +161,106 @@
 
   .navbar {
     padding: 14px 5%;
-    gap: 12px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
   }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  /* HAMBURGER BUTTON */
+
+  .mobile-menu-button {
+    display: block;
+    background: transparent;
+    border: none;
+    color: #253b32;
+    font-size: 27px;
+    cursor: pointer;
+    padding: 4px 8px;
+  }
+
+  /* MOBILE MENU */
 
   .nav-links {
-    gap: 12px;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background: white;
+    padding: 15px 5% 20px;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.10);
+    max-height: 75vh;
+    overflow-y: auto;
   }
 
-  .nav-links > a,
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links > a {
+    display: block;
+    padding: 12px 5px;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+  }
+
+  /* MOBILE DROPDOWNS */
+
+  .nav-dropdown {
+    width: 100%;
+    border-bottom: 1px solid #eee;
+  }
+
   .dropdown-button {
-    font-size: 12px;
+    width: 100%;
+    text-align: left;
+    padding: 13px 5px;
+    font-size: 14px;
+  }
+
+  .dropdown-menu {
+    display: none;
+    position: static;
+    width: 100%;
+    min-width: unset;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0 0 8px 12px;
+    background: #faf8f3;
+  }
+
+  .nav-dropdown.open .dropdown-menu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .dropdown-menu a {
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+
+  /* MOBILE CART */
+
+  .nav-links .cart-link {
+    margin-top: 12px;
+    text-align: center;
+    border-radius: 6px;
+    padding: 12px;
   }
 }
-/* Space below fixed header on public pages only */
+
+/* SPACE BELOW FIXED HEADER */
+
 .site-header + .public-content {
   padding-top: 130px;
 }

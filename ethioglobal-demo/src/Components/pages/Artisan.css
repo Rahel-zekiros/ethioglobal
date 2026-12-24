@@ -1,7 +1,7 @@
 
-/* ================================
+/* =========================================
    ETHIOGLOBAL - ARTISANS PAGE
-================================ */
+========================================= */
 
 .ethio-artisans-page,
 .ethio-artisans-page * {
@@ -15,9 +15,9 @@
   overflow: hidden;
 }
 
-/* ================================
+/* =========================================
    HERO SECTION
-================================ */
+========================================= */
 
 .ethio-artisans-hero {
   min-height: 520px;
@@ -26,6 +26,7 @@
   align-items: center;
   justify-content: center;
   text-align: center;
+
   background:
     linear-gradient(
       rgba(27, 43, 34, 0.88),
@@ -35,6 +36,7 @@
 }
 
 .ethio-artisans-hero-content {
+  width: 100%;
   max-width: 850px;
   animation: ethioArtisansFadeUp 0.9s ease both;
 }
@@ -92,16 +94,17 @@
   transform: translateY(-3px);
 }
 
-/* ================================
+/* =========================================
    INTRODUCTION
-================================ */
+========================================= */
 
 .ethio-artisans-intro {
+  width: 100%;
   max-width: 1100px;
   margin: 0 auto;
   padding: 85px 30px;
   display: grid;
-  grid-template-columns: 75px 1fr;
+  grid-template-columns: 75px minmax(0, 1fr);
   align-items: start;
   gap: 28px;
 }
@@ -133,16 +136,18 @@
   margin: 0;
 }
 
-/* ================================
+/* =========================================
    FEATURED ARTISANS
-================================ */
+========================================= */
 
 .ethio-artisans-featured {
+  width: 100%;
   padding: 85px 7%;
   background: #f2eee6;
 }
 
 .ethio-artisans-heading {
+  width: 100%;
   max-width: 1150px;
   margin: 0 auto 38px;
 }
@@ -163,6 +168,7 @@
 }
 
 .ethio-artisans-grid {
+  width: 100%;
   max-width: 1150px;
   margin: 0 auto;
   display: grid;
@@ -171,6 +177,7 @@
 }
 
 .ethio-artisans-card {
+  min-width: 0;
   background: #ffffff;
   border-radius: 7px;
   overflow: hidden;
@@ -194,6 +201,7 @@
 
 .ethio-artisans-image-wrapper {
   position: relative;
+  width: 100%;
   height: 280px;
   overflow: hidden;
   background: #e8e0d4;
@@ -268,6 +276,7 @@
 }
 
 .ethio-artisans-demo-note {
+  width: 100%;
   max-width: 1150px;
   margin: 25px auto 0;
   color: #888b84;
@@ -276,38 +285,63 @@
   text-align: center;
 }
 
-/* ================================
+/* =========================================
    CRAFT CATEGORIES
-================================ */
+========================================= */
 
 .ethio-artisans-crafts {
+  width: 100%;
+  box-sizing: border-box;
   padding: 90px 7%;
   text-align: center;
   background: #fbf9f4;
 }
 
 .ethio-artisans-crafts-heading {
+  width: 100%;
   max-width: 650px;
   margin: 0 auto 40px;
 }
 
+.ethio-artisans-crafts-heading h2 {
+  color: #26382e;
+  font-size: clamp(30px, 3.5vw, 43px);
+  line-height: 1.2;
+  margin: 0 0 14px;
+}
+
+.ethio-artisans-crafts-heading > p:last-child {
+  color: #777e76;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
 .ethio-artisans-craft-list {
+  width: 100%;
   max-width: 1050px;
   margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 15px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
 }
 
 .ethio-artisans-craft-list div {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   padding: 24px 12px;
   background: #f2eee6;
   border: 1px solid #e9e1d5;
   color: #34483a;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
+  text-align: center;
   border-radius: 5px;
-  transition: background 0.3s ease, color 0.3s ease,
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
     transform 0.3s ease;
 }
 
@@ -317,11 +351,12 @@
   transform: translateY(-5px);
 }
 
-/* ================================
+/* =========================================
    CLOSING SECTION
-================================ */
+========================================= */
 
 .ethio-artisans-closing {
+  width: 100%;
   padding: 85px 25px;
   text-align: center;
   background: #eee5d8;
@@ -350,6 +385,7 @@
 .ethio-artisans-closing a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 12px;
   padding: 15px 24px;
   background: #26382e;
@@ -366,9 +402,9 @@
   transform: translateY(-3px);
 }
 
-/* ================================
+/* =========================================
    ANIMATION
-================================ */
+========================================= */
 
 @keyframes ethioArtisansFadeUp {
   from {
@@ -382,9 +418,9 @@
   }
 }
 
-/* ================================
-   RESPONSIVE DESIGN
-================================ */
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
 
 @media (max-width: 900px) {
   .ethio-artisans-grid {
@@ -392,33 +428,71 @@
   }
 
   .ethio-artisans-craft-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
 @media (max-width: 600px) {
+
+  /* HERO */
+
   .ethio-artisans-hero {
+    width: 100%;
     min-height: 440px;
     padding: 80px 22px;
   }
 
-  .ethio-artisans-hero-description {
-    font-size: 14px;
+  .ethio-artisans-hero h1 {
+    font-size: 36px;
+    overflow-wrap: break-word;
   }
 
+  .ethio-artisans-hero-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .ethio-artisans-hero-button {
+    padding: 13px 18px;
+    font-size: 12px;
+  }
+
+  /* INTRODUCTION */
+
   .ethio-artisans-intro {
+    width: 100%;
     padding: 65px 22px;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 18px;
   }
 
-  .ethio-artisans-featured,
-  .ethio-artisans-crafts {
+  .ethio-artisans-intro-icon {
+    width: 58px;
+    height: 58px;
+    font-size: 23px;
+  }
+
+  .ethio-artisans-intro h2 {
+    font-size: 28px;
+  }
+
+  /* FEATURED ARTISANS */
+
+  .ethio-artisans-featured {
+    width: 100%;
     padding: 65px 20px;
   }
 
+  .ethio-artisans-heading {
+    margin-bottom: 30px;
+  }
+
   .ethio-artisans-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 22px;
   }
 
@@ -426,24 +500,60 @@
     height: 290px;
   }
 
+  .ethio-artisans-card-content {
+    padding: 22px 18px;
+  }
+
   .ethio-artisans-description {
     min-height: auto;
   }
 
+  /* CRAFT CATEGORIES */
+
+  .ethio-artisans-crafts {
+    width: 100%;
+    padding: 60px 20px;
+  }
+
+  .ethio-artisans-crafts-heading {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
   .ethio-artisans-craft-list {
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    margin: 0 auto;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
   }
 
   .ethio-artisans-craft-list div {
-    padding: 18px 8px;
-    font-size: 12px;
+    width: 100%;
+    padding: 18px 12px;
+    font-size: 13px;
   }
+
+  /* CLOSING */
 
   .ethio-artisans-closing {
     padding: 65px 20px;
   }
+
+  .ethio-artisans-closing h2 {
+    font-size: 30px;
+  }
+
+  .ethio-artisans-closing a {
+    padding: 14px 18px;
+    font-size: 11px;
+  }
 }
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
   .ethio-artisans-card,
@@ -452,35 +562,5 @@
   .ethio-artisans-hero-content {
     animation: none;
     transition: none;
-  }
-}
-/* CRAFT CATEGORY LAYOUT */
-
-.ethio-artisans-craft-list {
-  max-width: 1050px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 15px;
-  padding-left: 200px;
-}
-
-.ethio-artisans-craft-list div {
-  min-width: 0;
-  text-align: center;
-}
-
-/* TABLET */
-@media (max-width: 900px) {
-  .ethio-artisans-craft-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-/* MOBILE */
-@media (max-width: 500px) {
-  .ethio-artisans-craft-list {
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
   }
 }

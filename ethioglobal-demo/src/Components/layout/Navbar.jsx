@@ -1,4 +1,5 @@
 
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useCart } from "../../Components/context/CartContext";
 import "./Navbar.css";
@@ -6,10 +7,24 @@ import "./Navbar.css";
 function Navbar() {
   const { cartItems } = useCart();
 
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [activeDropdown, setActiveDropdown] = useState("");
+
   const cartCount = cartItems.reduce(
     (total, item) => total + item.quantity,
     0
   );
+
+  const closeMenu = () => {
+    setMenuOpen(false);
+    setActiveDropdown("");
+  };
+
+  const toggleDropdown = (name) => {
+    setActiveDropdown((current) =>
+      current === name ? "" : name
+    );
+  };
 
   return (
     <header className="site-header">
@@ -18,55 +33,80 @@ function Navbar() {
       </div>
 
       <nav className="navbar">
-        <Link className="logo" to="/">
+        <Link className="logo" to="/" onClick={closeMenu}>
           ETHIO<span>GLOBAL</span>
         </Link>
 
-        <div className="nav-links">
-          <Link to="/">Home</Link>
-          <Link to="/shop">Shop</Link>
-          <Link to="/artisans">Our Artisans</Link>
-          <Link to="/about">About Us</Link>
-          <Link to="/contact">Contact</Link>
+        {/* Mobile Hamburger Button */}
+        <button
+          className="mobile-menu-button"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle navigation menu"
+          aria-expanded={menuOpen}
+        >
+          {menuOpen ? "✕" : "☰"}
+        </button>
 
-          <div className="nav-dropdown">
-            <button className="dropdown-button">
+        <div className={`nav-links ${menuOpen ? "active" : ""}`}>
+          <Link to="/" onClick={closeMenu}>Home</Link>
+          <Link to="/shop" onClick={closeMenu}>Shop</Link>
+          <Link to="/artisans" onClick={closeMenu}>Our Artisans</Link>
+          <Link to="/about" onClick={closeMenu}>About Us</Link>
+          <Link to="/contact" onClick={closeMenu}>Contact</Link>
+
+          {/* Customer Dropdown */}
+          <div className={`nav-dropdown ${activeDropdown === "customer" ? "open" : ""}`}>
+            <button
+              className="dropdown-button"
+              onClick={() => toggleDropdown("customer")}
+            >
               Customer ▾
             </button>
+
             <div className="dropdown-menu">
-              <Link to="/customer-dashboard">Customer Dashboard</Link>
-              <Link to="/profile">My Profile</Link>
-              <Link to="/my-orders">My Orders</Link>
-              <Link to="/track-order">Track Order</Link>
+              <Link to="/customer-dashboard" onClick={closeMenu}>Customer Dashboard</Link>
+              <Link to="/profile" onClick={closeMenu}>My Profile</Link>
+              <Link to="/my-orders" onClick={closeMenu}>My Orders</Link>
+              <Link to="/track-order" onClick={closeMenu}>Track Order</Link>
             </div>
           </div>
 
-          <div className="nav-dropdown">
-            <button className="dropdown-button">
+          {/* Admin Dropdown */}
+          <div className={`nav-dropdown ${activeDropdown === "admin" ? "open" : ""}`}>
+            <button
+              className="dropdown-button"
+              onClick={() => toggleDropdown("admin")}
+            >
               Admin ▾
             </button>
+
             <div className="dropdown-menu">
-              <Link to="/admin">Admin Dashboard</Link>
-              <Link to="/manage-products">Manage Products</Link>
-              <Link to="/manage-orders">Manage Orders</Link>
+              <Link to="/admin" onClick={closeMenu}>Admin Dashboard</Link>
+              <Link to="/manage-products" onClick={closeMenu}>Manage Products</Link>
+              <Link to="/manage-orders" onClick={closeMenu}>Manage Orders</Link>
             </div>
           </div>
 
-          <div className="nav-dropdown">
-            <button className="dropdown-button">
+          {/* Artisan Dropdown */}
+          <div className={`nav-dropdown ${activeDropdown === "artisan" ? "open" : ""}`}>
+            <button
+              className="dropdown-button"
+              onClick={() => toggleDropdown("artisan")}
+            >
               Artisan ▾
             </button>
+
             <div className="dropdown-menu">
-              <Link to="/artisan-dashboard">Artisan Dashboard</Link>
-              <Link to="/artisan-profile">My Profile</Link>
-              <Link to="/artisan-products">My Products</Link>
-              <Link to="/artisan-add-product">Add New Product</Link>
-              <Link to="/artisan-orders">My Orders</Link>
-              <Link to="/artisan-earnings">My Earnings</Link>
+              <Link to="/artisan-dashboard" onClick={closeMenu}>Artisan Dashboard</Link>
+              <Link to="/artisan-profile" onClick={closeMenu}>My Profile</Link>
+              <Link to="/artisan-products" onClick={closeMenu}>My Products</Link>
+              <Link to="/artisan-add-product" onClick={closeMenu}>Add New Product</Link>
+              <Link to="/artisan-orders" onClick={closeMenu}>My Orders</Link>
+              <Link to="/artisan-earnings" onClick={closeMenu}>My Earnings</Link>
             </div>
           </div>
 
-          <Link className="cart-link" to="/cart">
+          <Link className="cart-link" to="/cart" onClick={closeMenu}>
             🛒 Cart ({cartCount})
           </Link>
         </div>

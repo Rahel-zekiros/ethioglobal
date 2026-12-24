@@ -380,7 +380,7 @@
   background: #b58b50;
 }
 
-/* Help Card */
+/* Help Section */
 .track-help-card {
   text-align: center;
   background: white;
@@ -494,6 +494,11 @@
     flex-direction: column;
   }
 
+  /* Only the mobile Order ID input height is increased */
+  .track-search-content input {
+    height: 65px;
+  }
+
   .track-search-content button {
     width: 100%;
   }
@@ -526,5 +531,14 @@
 @media (max-width: 350px) {
   .tracking-info-grid {
     grid-template-columns: 1fr;
+  }
+}
+@media screen and (max-width: 550px) {
+  .track-order-page .track-search-card .track-search-content form input {
+    height: 60px !important;
+    min-height: 60px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    box-sizing: border-box !important;
   }
 }
