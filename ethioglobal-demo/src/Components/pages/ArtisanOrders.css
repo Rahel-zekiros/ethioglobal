@@ -1,0 +1,140 @@
+.artisan-orders-page {
+  padding: 35px;
+  background: #faf8f3;
+  min-height: 100%;
+  color: #253b32;
+}
+
+.artisan-orders-header {
+  margin-bottom: 25px;
+}
+
+.artisan-orders-header h1 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.artisan-orders-summary,
+.artisan-order-card,
+.artisan-orders-empty {
+  background: white;
+  border: 1px solid #e9e1d7;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+.artisan-orders-summary span,
+.artisan-order-top span {
+  color: #8a7668;
+  font-size: 13px;
+}
+
+.artisan-orders-summary h2 {
+  font-size: 30px;
+  margin: 8px 0 0;
+}
+
+.artisan-order-top,
+.artisan-order-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.artisan-order-top h3 {
+  margin: 6px 0;
+}
+
+.artisan-order-status {
+  background: #f5eadb;
+  color: #754b3a !important;
+  padding: 7px 13px;
+  border-radius: 20px;
+}
+
+.artisan-order-customer,
+.artisan-order-products {
+  border-top: 1px solid #eee7df;
+  margin-top: 20px;
+  padding-top: 15px;
+}
+
+.artisan-order-customer p {
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.artisan-order-product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.artisan-order-product img {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.artisan-order-product p {
+  margin: 5px 0;
+  color: #796e65;
+}
+
+.artisan-order-bottom {
+  border-top: 1px solid #eee7df;
+  padding-top: 17px;
+  margin-top: 15px;
+}
+
+.artisan-orders-empty {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+@media (max-width: 600px) {
+  .artisan-orders-page {
+    padding: 20px 14px;
+  }
+
+  .artisan-orders-header h1 {
+    font-size: 26px;
+  }
+}
+
+.artisan-update-status {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #eee7df;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.artisan-update-status label {
+  font-weight: 600;
+  color: #253b32;
+}
+
+.artisan-update-status select {
+  width: 100%;
+  max-width: 280px;
+  padding: 12px;
+  border: 1px solid #d8c9b9;
+  border-radius: 8px;
+  background: white;
+  color: #253b32;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.artisan-update-status select:focus {
+  outline: 2px solid #b58b50;
+  border-color: #b58b50;
+}

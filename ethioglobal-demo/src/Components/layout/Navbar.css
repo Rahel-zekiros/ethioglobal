@@ -1,0 +1,165 @@
+
+/* HEADER - ANNOUNCEMENT + NAVBAR */
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* ANNOUNCEMENT */
+
+.announcement {
+  background: #253b32;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 18px 5%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.logo {
+  color: #253b32;
+  font-size: 23px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #b58b50;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-links > a,
+.dropdown-button {
+  color: #253b32;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-links > a:hover,
+.dropdown-button:hover {
+  color: #b58b50;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.dropdown-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 8px 0;
+  font-family: inherit;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 180px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+  padding: 8px 0;
+  z-index: 1100;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-menu a {
+  padding: 11px 16px;
+  color: #253b32;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu a:hover {
+  background: #faf8f3;
+  color: #b58b50;
+}
+
+.nav-links .cart-link {
+  background: #253b32;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+.nav-links .cart-link:hover {
+  background: #b58b50;
+  color: white;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    justify-content: flex-start;
+    gap: 15px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .announcement {
+    font-size: 11px;
+    padding: 9px 5px;
+  }
+
+  .navbar {
+    padding: 14px 5%;
+    gap: 12px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links > a,
+  .dropdown-button {
+    font-size: 12px;
+  }
+}
+/* Space below fixed header on public pages only */
+.site-header + .public-content {
+  padding-top: 130px;
+}

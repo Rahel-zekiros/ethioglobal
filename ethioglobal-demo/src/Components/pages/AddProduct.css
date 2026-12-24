@@ -1,0 +1,131 @@
+
+.add-product-page {
+  min-height: 100%;
+  padding: 35px;
+  background: #faf8f3;
+  color: #253b32;
+}
+
+.add-product-header {
+  margin-bottom: 30px;
+}
+
+.add-product-header .eyebrow {
+  color: #a16b4d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.add-product-header h1 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.add-product-header p {
+  color: #777;
+  line-height: 1.6;
+}
+
+.add-product-card {
+  max-width: 850px;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #eee5dc;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.add-product-card h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.add-product-card > p {
+  color: #777;
+  margin-bottom: 28px;
+}
+
+.add-product-message {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #edf6ed;
+  color: #28633a;
+  font-size: 14px;
+}
+
+.add-product-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.add-product-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.add-product-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #394b40;
+}
+
+.add-product-group input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #ded6cd;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.add-product-group input:focus {
+  border-color: #a16b4d;
+  box-shadow: 0 0 0 3px rgba(161, 107, 77, 0.12);
+}
+
+.add-product-btn {
+  margin-top: 28px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  background: #754b3a;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.add-product-btn:hover {
+  background: #5f3b2d;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 650px) {
+  .add-product-page {
+    padding: 22px 16px;
+  }
+
+  .add-product-header h1 {
+    font-size: 26px;
+  }
+
+  .add-product-card {
+    padding: 22px 17px;
+  }
+
+  .add-product-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .add-product-btn {
+    width: 100%;
+  }
+}

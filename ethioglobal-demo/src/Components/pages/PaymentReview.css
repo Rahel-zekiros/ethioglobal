@@ -1,0 +1,186 @@
+
+.payment-review-page {
+  min-height: 80vh;
+  padding: 70px 6%;
+  background: #f8f7f4;
+}
+
+.payment-review-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.payment-review-header {
+  margin-bottom: 35px;
+}
+
+.payment-review-header h1 {
+  color: #26382d;
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.payment-review-header p:last-child {
+  color: #777;
+}
+
+.payment-review-layout {
+  display: grid;
+  gap: 22px;
+}
+
+.review-card {
+  background: white;
+  border: 1px solid #e9e6df;
+  border-radius: 13px;
+  padding: 28px;
+}
+
+.review-card h2 {
+  color: #26382d;
+  margin-bottom: 22px;
+}
+
+.review-product,
+.review-info,
+.review-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 18px;
+  color: #555;
+}
+
+.review-product strong,
+.review-info strong {
+  color: #26382d;
+  text-align: right;
+}
+
+.review-total {
+  border-top: 1px solid #e9e6df;
+  padding-top: 20px;
+  margin-top: 25px;
+  margin-bottom: 0;
+  font-size: 19px;
+  color: #26382d;
+}
+
+.review-demo-notice {
+  background: #fff8e9;
+  border: 1px solid #f0dfb9;
+  border-radius: 9px;
+  padding: 17px;
+  color: #725525;
+}
+
+.review-demo-notice p {
+  font-size: 14px;
+  margin: 7px 0 0;
+}
+
+.review-customer-info p {
+  color: #777;
+  margin: 9px 0;
+  overflow-wrap: anywhere;
+}
+
+.review-customer-info p:first-child {
+  color: #26382d;
+}
+
+.review-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.review-actions button {
+  flex: 1;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.review-back-button {
+  background: white;
+  color: #26382d;
+  border: 1px solid #26382d;
+}
+
+.review-back-button:hover {
+  background: #f0eee8;
+}
+
+.review-confirm-button {
+  background: #26382d;
+  color: white;
+  border: none;
+}
+
+.review-confirm-button:hover {
+  background: #b78b48;
+}
+
+@media (max-width: 600px) {
+  .payment-review-page {
+    padding: 45px 5%;
+  }
+
+  .payment-review-header h1 {
+    font-size: 30px;
+  }
+
+  .review-card {
+    padding: 21px;
+  }
+
+  .review-actions {
+    flex-direction: column;
+  }
+}
+
+.review-stock-warning {
+  background: #fff1ef;
+  border: 1px solid #efc5c0;
+  border-left: 4px solid #b42318;
+  border-radius: 8px;
+  padding: 22px;
+  margin-bottom: 24px;
+  color: #9f3028;
+}
+
+.review-stock-warning h2 {
+  margin-top: 0;
+}
+
+.review-stock-warning p,
+.review-stock-warning li {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.review-stock-warning ul {
+  padding-left: 22px;
+}
+
+.review-stock-warning button {
+  margin-top: 12px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 5px;
+  background: #9f3028;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.review-confirm-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

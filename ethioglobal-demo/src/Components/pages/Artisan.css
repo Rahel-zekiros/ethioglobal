@@ -1,0 +1,486 @@
+
+/* ================================
+   ETHIOGLOBAL - ARTISANS PAGE
+================================ */
+
+.ethio-artisans-page,
+.ethio-artisans-page * {
+  box-sizing: border-box;
+}
+
+.ethio-artisans-page {
+  width: 100%;
+  background: #fbf9f4;
+  color: #26382e;
+  overflow: hidden;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+
+.ethio-artisans-hero {
+  min-height: 520px;
+  padding: 110px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    linear-gradient(
+      rgba(27, 43, 34, 0.88),
+      rgba(27, 43, 34, 0.88)
+    ),
+    url("/images/artisans-hero.jpg") center/cover no-repeat;
+}
+
+.ethio-artisans-hero-content {
+  max-width: 850px;
+  animation: ethioArtisansFadeUp 0.9s ease both;
+}
+
+.ethio-artisans-eyebrow,
+.ethio-artisans-section-label {
+  display: block;
+  color: #bd895f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.ethio-artisans-hero h1 {
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: 1.15;
+  font-weight: 600;
+  margin: 0 0 22px;
+}
+
+.ethio-artisans-hero h1 span {
+  display: block;
+  color: #d5a77e;
+}
+
+.ethio-artisans-hero-description {
+  max-width: 650px;
+  margin: 0 auto 32px;
+  color: #e5e9e4;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.ethio-artisans-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 25px;
+  background: #bd7950;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.ethio-artisans-hero-button:hover {
+  background: #a96540;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* ================================
+   INTRODUCTION
+================================ */
+
+.ethio-artisans-intro {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 85px 30px;
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  align-items: start;
+  gap: 28px;
+}
+
+.ethio-artisans-intro-icon {
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee5d8;
+  color: #a96540;
+  font-size: 27px;
+  border-radius: 50%;
+}
+
+.ethio-artisans-intro h2 {
+  font-size: clamp(27px, 3vw, 38px);
+  line-height: 1.3;
+  margin: 0 0 15px;
+  color: #26382e;
+}
+
+.ethio-artisans-intro p:last-child {
+  max-width: 750px;
+  color: #737b73;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* ================================
+   FEATURED ARTISANS
+================================ */
+
+.ethio-artisans-featured {
+  padding: 85px 7%;
+  background: #f2eee6;
+}
+
+.ethio-artisans-heading {
+  max-width: 1150px;
+  margin: 0 auto 38px;
+}
+
+.ethio-artisans-heading h2,
+.ethio-artisans-crafts-heading h2 {
+  color: #26382e;
+  font-size: clamp(30px, 3.5vw, 43px);
+  line-height: 1.2;
+  margin: 0 0 14px;
+}
+
+.ethio-artisans-heading p:last-child,
+.ethio-artisans-crafts-heading > p:last-child {
+  color: #777e76;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ethio-artisans-grid {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.ethio-artisans-card {
+  background: #ffffff;
+  border-radius: 7px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(36, 55, 45, 0.05);
+  animation: ethioArtisansFadeUp 0.8s ease both;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.ethio-artisans-card:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.ethio-artisans-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.ethio-artisans-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(36, 55, 45, 0.12);
+}
+
+.ethio-artisans-image-wrapper {
+  position: relative;
+  height: 280px;
+  overflow: hidden;
+  background: #e8e0d4;
+}
+
+.ethio-artisans-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.ethio-artisans-card:hover .ethio-artisans-image-wrapper img {
+  transform: scale(1.07);
+}
+
+.ethio-artisans-craft-tag {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  padding: 8px 13px;
+  background: #fbf9f4;
+  color: #34483a;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 3px;
+}
+
+.ethio-artisans-card-content {
+  padding: 25px 23px 27px;
+}
+
+.ethio-artisans-card-content h3 {
+  color: #26382e;
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.ethio-artisans-location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #a16e4b;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.ethio-artisans-description {
+  color: #777e76;
+  font-size: 13px;
+  line-height: 1.8;
+  min-height: 70px;
+  margin-bottom: 20px;
+}
+
+.ethio-artisans-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #a96540;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap 0.3s ease, color 0.3s ease;
+}
+
+.ethio-artisans-card-link:hover {
+  color: #26382e;
+  gap: 15px;
+}
+
+.ethio-artisans-demo-note {
+  max-width: 1150px;
+  margin: 25px auto 0;
+  color: #888b84;
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* ================================
+   CRAFT CATEGORIES
+================================ */
+
+.ethio-artisans-crafts {
+  padding: 90px 7%;
+  text-align: center;
+  background: #fbf9f4;
+}
+
+.ethio-artisans-crafts-heading {
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.ethio-artisans-craft-list {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.ethio-artisans-craft-list div {
+  padding: 24px 12px;
+  background: #f2eee6;
+  border: 1px solid #e9e1d5;
+  color: #34483a;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: background 0.3s ease, color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.ethio-artisans-craft-list div:hover {
+  background: #26382e;
+  color: #ffffff;
+  transform: translateY(-5px);
+}
+
+/* ================================
+   CLOSING SECTION
+================================ */
+
+.ethio-artisans-closing {
+  padding: 85px 25px;
+  text-align: center;
+  background: #eee5d8;
+}
+
+.ethio-artisans-closing > p {
+  color: #a16e4b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.ethio-artisans-closing h2 {
+  max-width: 700px;
+  margin: 0 auto 28px;
+  color: #26382e;
+  font-size: clamp(30px, 4vw, 45px);
+  line-height: 1.3;
+}
+
+.ethio-artisans-closing h2 span {
+  color: #a96540;
+}
+
+.ethio-artisans-closing a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 24px;
+  background: #26382e;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.ethio-artisans-closing a:hover {
+  background: #a96540;
+  transform: translateY(-3px);
+}
+
+/* ================================
+   ANIMATION
+================================ */
+
+@keyframes ethioArtisansFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+  .ethio-artisans-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ethio-artisans-craft-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .ethio-artisans-hero {
+    min-height: 440px;
+    padding: 80px 22px;
+  }
+
+  .ethio-artisans-hero-description {
+    font-size: 14px;
+  }
+
+  .ethio-artisans-intro {
+    padding: 65px 22px;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ethio-artisans-featured,
+  .ethio-artisans-crafts {
+    padding: 65px 20px;
+  }
+
+  .ethio-artisans-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .ethio-artisans-image-wrapper {
+    height: 290px;
+  }
+
+  .ethio-artisans-description {
+    min-height: auto;
+  }
+
+  .ethio-artisans-craft-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .ethio-artisans-craft-list div {
+    padding: 18px 8px;
+    font-size: 12px;
+  }
+
+  .ethio-artisans-closing {
+    padding: 65px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ethio-artisans-card,
+  .ethio-artisans-card *,
+  .ethio-artisans-craft-list div,
+  .ethio-artisans-hero-content {
+    animation: none;
+    transition: none;
+  }
+}
+/* CRAFT CATEGORY LAYOUT */
+
+.ethio-artisans-craft-list {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  padding-left: 200px;
+}
+
+.ethio-artisans-craft-list div {
+  min-width: 0;
+  text-align: center;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .ethio-artisans-craft-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+  .ethio-artisans-craft-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+}

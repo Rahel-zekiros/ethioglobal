@@ -1,0 +1,284 @@
+
+.artisan-dashboard {
+  min-height: 80vh;
+  padding: 60px 20px;
+  background: #faf8f3;
+}
+
+.artisan-dashboard-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.artisan-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.artisan-dashboard-header h1 {
+  color: #253b32;
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.artisan-dashboard-header p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.artisan-dashboard-badge {
+  background: #e9eee9;
+  color: #253b32;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Statistics */
+
+.artisan-dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.artisan-stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  border-left: 4px solid #b58b50;
+}
+
+.artisan-stat-card span {
+  color: #777;
+  font-size: 14px;
+}
+
+.artisan-stat-card h2 {
+  color: #253b32;
+  font-size: 28px;
+  margin-top: 12px;
+}
+
+/* Profile Form */
+
+.artisan-profile-card {
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.artisan-section-heading {
+  margin-bottom: 28px;
+}
+
+.artisan-section-heading h2 {
+  color: #253b32;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.artisan-section-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.artisan-success-message {
+  background: #e9f5ec;
+  color: #246b3b;
+  padding: 13px 16px;
+  border-radius: 6px;
+  margin-bottom: 22px;
+}
+
+.artisan-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.artisan-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.artisan-form-group label {
+  color: #253b32;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.artisan-form-group input,
+.artisan-form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.artisan-form-group input:focus,
+.artisan-form-group textarea:focus {
+  border-color: #b58b50;
+}
+
+.artisan-form-group textarea {
+  resize: vertical;
+}
+
+.artisan-bio-group {
+  grid-column: 1 / -1;
+}
+
+.save-artisan-btn {
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: #253b32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.save-artisan-btn:hover {
+  background: #b58b50;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .artisan-dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .artisan-dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .artisan-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .artisan-bio-group {
+    grid-column: auto;
+  }
+
+  .artisan-profile-card {
+    padding: 22px;
+  }
+
+  .artisan-dashboard-header h1 {
+    font-size: 28px;
+  }
+}
+
+/* Recent Orders Section */
+
+.artisan-recent-orders {
+  background: #fff;
+  padding: 28px;
+  margin-bottom: 30px;
+  border-radius: 14px;
+  border: 1px solid #eee5db;
+  box-shadow: 0 5px 18px rgba(40, 35, 25, 0.04);
+}
+
+.artisan-recent-orders .artisan-section-heading {
+  margin-bottom: 22px;
+}
+
+.artisan-recent-orders .artisan-section-heading h2 {
+  color: #253b32;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.artisan-no-orders {
+  color: #888;
+  padding: 20px 0;
+}
+
+.artisan-recent-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.artisan-recent-order-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px;
+  border: 1px solid #eee7df;
+  border-radius: 10px;
+  background: #fdfcf9;
+}
+
+.artisan-recent-order-card > div:first-child strong {
+  color: #754b3a;
+  font-size: 15px;
+}
+
+.artisan-recent-order-card p {
+  color: #444;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.artisan-recent-order-card span {
+  color: #999;
+  font-size: 12px;
+}
+
+.artisan-recent-order-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.artisan-recent-order-info strong {
+  color: #253b32;
+  font-size: 17px;
+}
+
+.artisan-recent-order-info span {
+  background: #e0f4e8;
+  color: #287447;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* Dashboard responsive design */
+
+@media (max-width: 600px) {
+  .artisan-recent-orders {
+    padding: 20px 16px;
+  }
+
+  .artisan-recent-order-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .artisan-recent-order-info {
+    align-items: flex-start;
+  }
+}
