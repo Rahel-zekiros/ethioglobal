@@ -8,9 +8,8 @@ import {
   useLocation,
 } from "react-router-dom";
 
-import Navbar from "./components/layout/Navbar";
-import Footer from "./components/layout/Footer";
-
+import Navbar from "./Components/layout/Navbar";
+import Footer from "./Components/layout/Footer";
 import Home from "./Components/home/Home";
 import Artisans from "./Components/pages/Artisan";
 import Shop from "./Components/pages/Shop";
